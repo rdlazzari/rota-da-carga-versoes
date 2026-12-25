@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Configurar o Rota da Carga</title>
+<style>
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #EDF0F5; color: #0F1B33; font: 20px/1.45 system-ui, sans-serif; }
+main { max-width: 420px; padding: 24px; }
+h1 { font-size: 30px; line-height: 1.15; margin: 0 0 12px; }
+a { display: block; margin-top: 24px; padding: 22px; border-radius: 20px; background: #FFB114; color: #0F1B33; font-weight: 700; font-size: 22px; text-align: center; text-decoration: none; }
+[hidden] { display: none; }
+</style>
+</head>
+<body>
+<main>
+<h1>Rota da Carga</h1>
+<p id="texto">Este link precisa ser aberto no celular Android com o app instalado.</p>
+<a id="abrir" hidden>Configurar o app</a>
+</main>
+<script>
+// A chave vem depois do "#", parte do endereço que o navegador não envia ao servidor.
+const chave = (location.hash.match(/^#chave=([A-Za-z0-9+\/=_.%-]{20,400})$/) || [])[1];
+const texto = document.getElementById('texto');
+if (location.search === '?falta') texto.textContent = 'Não consegui abrir o app. Instale ou atualize o Rota da Carga e toque no link de novo.';
+else if (!chave) texto.textContent = 'Este link está incompleto. Peça que enviem de novo.';
+else if (/Android/i.test(navigator.userAgent)) {
+  texto.textContent = 'Toque no botão. O app abre e pede para você confirmar.';
+  const volta = encodeURIComponent(location.origin + location.pathname + '?falta');
+  const abrir = document.getElementById('abrir');
+  abrir.href = 'intent://configurar?chave=' + chave + '#Intent;scheme=rotadacarga;package=br.com.rotadacarga;S.browser_fallback_url=' + volta + ';end';
+  abrir.hidden = false;
+}
+</script>
+</body>
+</html>

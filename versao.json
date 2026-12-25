@@ -1,8 +1,8 @@
 {
-  "codigo": 8,
-  "nome": "0.4.0",
-  "apk": "rota-da-carga-0.4.0.apk",
-  "sha256": "125ba182e28d6348eeb6bc6a669ff370613d8fc2cbb0940ef5b941956bc7cf97",
-  "bytes": 33013473,
-  "novidades": "Fale o endereço e o app preenche para você conferir. Escolha seu caminhão numa lista: o app preenche as medidas e você só informa a altura e confirma."
+  "codigo": 9,
+  "nome": "0.5.0",
+  "apk": "rota-da-carga-0.5.0.apk",
+  "sha256": "59ff78de5474aa5af8447cb11e9c20d40431d1a912afbdc28122ad01fbc6e7e1",
+  "bytes": 33038233,
+  "novidades": "A ordem das entregas agora leva em conta altura, peso e tamanho do caminhão. O app avisa antes de abrir o Waze ou o Google Maps em trecho com restrição. Cada nota tem a sua baixa: entregue, parcial ou voltou. Dá para separar e juntar entregas."
 }

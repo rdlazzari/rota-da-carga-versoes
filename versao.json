@@ -1,8 +1,8 @@
 {
-  "codigo": 11,
-  "nome": "0.5.2",
-  "apk": "rota-da-carga-0.5.2.apk",
-  "sha256": "fc6653c97502e0ea983ddc9d361f5e5d623bad02f4d0f464b190a84fe06c6cb3",
-  "bytes": 33044689,
-  "novidades": "Depois de baixar, o Android abre uma janela. Toque em Atualizar nela também e espere terminar, sem sair. Se aparecer Cancelada, toque em Atualizar de novo."
+  "codigo": 13,
+  "nome": "0.7.0",
+  "apk": "rota-da-carga-0.7.0.apk",
+  "sha256": "2b96974d9f22b9ef5d7d8ddd7efae7a73d8bf03881bb454aff916fbfecf20d4d",
+  "bytes": 45612836,
+  "novidades": "Ruas e números do RS sem internet, endereço da nota mais certo e entrega parcial com volumes. Depois de baixar, toque em Atualizar também na janela do Android. No fim o app fecha sozinho: é só abrir de novo."
 }

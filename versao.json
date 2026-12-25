@@ -1,0 +1,8 @@
+{
+  "codigo": 4,
+  "nome": "0.1.3",
+  "apk": "rota-da-carga-0.1.3.apk",
+  "sha256": "d80809eef6b1b8b01c7488825265740d93c83c8666636423d73cb7ac1b9e60e2",
+  "bytes": 32667192,
+  "novidades": "Leitura do endereço da nota corrigida e atualização pelo próprio app."
+}

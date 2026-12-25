@@ -4,5 +4,5 @@
   "apk": "rota-da-carga-0.5.2.apk",
   "sha256": "fc6653c97502e0ea983ddc9d361f5e5d623bad02f4d0f464b190a84fe06c6cb3",
   "bytes": 33044689,
-  "novidades": "Se o Android não instalar a atualização, o app agora explica o motivo e deixa continuar."
+  "novidades": "Depois de baixar, o Android abre uma janela. Toque em Atualizar nela também e espere terminar, sem sair. Se aparecer Cancelada, toque em Atualizar de novo."
 }

@@ -1,8 +1,8 @@
 {
-  "codigo": 7,
-  "nome": "0.3.0",
-  "apk": "rota-da-carga-0.3.0.apk",
-  "sha256": "d4f782ec781ac552bc16c18937a10f7c8552a3ef6476e022ae128c102cd480f7",
-  "bytes": 32954449,
-  "novidades": "Endereços e rota mais confiáveis, notas do mesmo cliente juntas, hora de cada entrega, PDF e ordem de carregar. Confirme as medidas do caminhão em Ajustes."
+  "codigo": 8,
+  "nome": "0.4.0",
+  "apk": "rota-da-carga-0.4.0.apk",
+  "sha256": "125ba182e28d6348eeb6bc6a669ff370613d8fc2cbb0940ef5b941956bc7cf97",
+  "bytes": 33013473,
+  "novidades": "Fale o endereço e o app preenche para você conferir. Escolha seu caminhão numa lista: o app preenche as medidas e você só informa a altura e confirma."
 }

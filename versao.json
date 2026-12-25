@@ -1,8 +1,8 @@
 {
-  "codigo": 15,
-  "nome": "0.9.0",
-  "apk": "rota-da-carga-0.9.0.apk",
-  "sha256": "3e993d96182960f0b44b5e5ebefb6dd6784f029ada61ea27bc59bf282f3d5fa6",
-  "bytes": 45651724,
-  "novidades": "Horário de recebimento e tempo de descarga na ordem das entregas, com aviso de cliente que vai fechar. Convites para ligar outros celulares sem passar a chave. Se o Android abrir uma janela, toque em Atualizar. No fim o app fecha sozinho: é só abrir de novo."
+  "codigo": 16,
+  "nome": "0.9.1",
+  "apk": "rota-da-carga-0.9.1.apk",
+  "sha256": "7473408b5429d1cfd9fb59ceb7b98afd3ed644aef35988f9a61dcacfa9959257",
+  "bytes": 45660940,
+  "novidades": "Corrige o ponto errado que ficava guardado de uma entrega anterior: agora vale o endereço. Horário de recebimento e tempo de descarga na ordem das entregas. Convites para ligar outros celulares. Se o Android abrir uma janela, toque em Atualizar. No fim o app fecha sozinho: é só abrir de novo."
 }

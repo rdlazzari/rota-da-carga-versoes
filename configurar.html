@@ -21,16 +21,16 @@ a { display: block; margin-top: 24px; padding: 22px; border-radius: 20px; backgr
 <a id="abrir" hidden>Configurar o app</a>
 </main>
 <script>
-// A chave vem depois do "#", parte do endereço que o navegador não envia ao servidor.
-const chave = (location.hash.match(/^#chave=([A-Za-z0-9+\/=_.%-]{20,400})$/) || [])[1];
+// O convite (ou a chave, nos links antigos) vem depois do "#", parte do endereço que o navegador não envia ao servidor.
+const recebido = location.hash.match(/^#(convite=[A-Za-z0-9_-]{24}|chave=[A-Za-z0-9+\/=_.%-]{20,400})$/);
 const texto = document.getElementById('texto');
 if (location.search === '?falta') texto.textContent = 'Não consegui abrir o app. Instale ou atualize o Rota da Carga e toque no link de novo.';
-else if (!chave) texto.textContent = 'Este link está incompleto. Peça que enviem de novo.';
+else if (!recebido) texto.textContent = 'Este link está incompleto. Peça que enviem de novo.';
 else if (/Android/i.test(navigator.userAgent)) {
   texto.textContent = 'Toque no botão. O app abre e pede para você confirmar.';
   const volta = encodeURIComponent(location.origin + location.pathname + '?falta');
   const abrir = document.getElementById('abrir');
-  abrir.href = 'intent://configurar?chave=' + chave + '#Intent;scheme=rotadacarga;package=br.com.rotadacarga;S.browser_fallback_url=' + volta + ';end';
+  abrir.href = 'intent://configurar?' + recebido[1] + '#Intent;scheme=rotadacarga;package=br.com.rotadacarga;S.browser_fallback_url=' + volta + ';end';
   abrir.hidden = false;
 }
 </script>

@@ -1,8 +1,8 @@
 {
-  "codigo": 5,
-  "nome": "0.2.0",
-  "apk": "rota-da-carga-0.2.0.apk",
-  "sha256": "3a935f29925104b1a7f808c9eedcc9a2b080cd64e25c56bc3c11da7995db0d2e",
-  "bytes": 32900177,
-  "novidades": "Telas novas, endereço previsto enquanto digita e mapa com a porcentagem da rota."
+  "codigo": 6,
+  "nome": "0.2.1",
+  "apk": "rota-da-carga-0.2.1.apk",
+  "sha256": "883725ee82dc68621848058217747f357d1f6ccb681a7168ac62f3ee3baea10a",
+  "bytes": 32940369,
+  "novidades": "Endereços e rota mais confiáveis. Confirme as medidas do caminhão em Ajustes. As cargas encerradas agora ficam guardadas com os canhotos."
 }

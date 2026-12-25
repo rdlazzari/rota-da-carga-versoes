@@ -1,8 +1,8 @@
 {
-  "codigo": 16,
-  "nome": "0.9.1",
-  "apk": "rota-da-carga-0.9.1.apk",
-  "sha256": "7473408b5429d1cfd9fb59ceb7b98afd3ed644aef35988f9a61dcacfa9959257",
-  "bytes": 45660940,
-  "novidades": "Corrige o ponto errado que ficava guardado de uma entrega anterior: agora vale o endereço. Horário de recebimento e tempo de descarga na ordem das entregas. Convites para ligar outros celulares. Se o Android abrir uma janela, toque em Atualizar. No fim o app fecha sozinho: é só abrir de novo."
+  "codigo": 20,
+  "nome": "0.10.3",
+  "apk": "rota-da-carga-0.10.3.apk",
+  "sha256": "4fdd6ff9d2f135dd27a7162cdf413b84ed485ee1323e54ecfb99238d5ecbe71b",
+  "bytes": 46288442,
+  "novidades": "Pontes sem altura no mapa: o app desvia quando dá e avisa quando não dá. Depois do botão Navegar, ele fala se o caminhão sair do caminho. Compare a rota mais rápida, a mais curta e a mais barata. Seus dados mais protegidos, com cópia com senha. Depois de atualizar, refaça a rota. Se o Android abrir uma janela, toque em Atualizar. No fim o app fecha sozinho: é só abrir de novo."
 }

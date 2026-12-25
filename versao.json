@@ -1,8 +1,8 @@
 {
-  "codigo": 10,
-  "nome": "0.5.1",
-  "apk": "rota-da-carga-0.5.1.apk",
-  "sha256": "e665971003afd8464b37779282faaeca02cba52c3d68bfedade9dbde50097d67",
-  "bytes": 33042325,
-  "novidades": "Configure outro celular mandando um link pelo WhatsApp, sem digitar a chave."
+  "codigo": 11,
+  "nome": "0.5.2",
+  "apk": "rota-da-carga-0.5.2.apk",
+  "sha256": "fc6653c97502e0ea983ddc9d361f5e5d623bad02f4d0f464b190a84fe06c6cb3",
+  "bytes": 33044689,
+  "novidades": "Se o Android não instalar a atualização, o app agora explica o motivo e deixa continuar."
 }

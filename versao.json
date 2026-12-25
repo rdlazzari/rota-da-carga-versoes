@@ -1,8 +1,8 @@
 {
-  "codigo": 4,
-  "nome": "0.1.3",
-  "apk": "rota-da-carga-0.1.3.apk",
-  "sha256": "d80809eef6b1b8b01c7488825265740d93c83c8666636423d73cb7ac1b9e60e2",
-  "bytes": 32667192,
-  "novidades": "Leitura do endereço da nota corrigida e atualização pelo próprio app."
+  "codigo": 5,
+  "nome": "0.2.0",
+  "apk": "rota-da-carga-0.2.0.apk",
+  "sha256": "3a935f29925104b1a7f808c9eedcc9a2b080cd64e25c56bc3c11da7995db0d2e",
+  "bytes": 32900177,
+  "novidades": "Telas novas, endereço previsto enquanto digita e mapa com a porcentagem da rota."
 }

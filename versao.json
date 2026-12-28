@@ -1,8 +1,8 @@
 {
-  "codigo": 24,
-  "nome": "0.13.0",
-  "apk": "rota-da-carga-0.13.0.apk",
-  "sha256": "646099da419f975afb6a1056131897ca687ad2e647b0bbf176fed08907d790bc",
-  "bytes": 46688583,
-  "novidades": "Cliente com endereço já confirmado volta validado na próxima carga. Só pede conferência o que nunca foi confirmado. Se o Android abrir uma janela, toque em Atualizar. No fim o app fecha sozinho: é só abrir de novo."
+  "codigo": 25,
+  "nome": "0.14.0",
+  "apk": "rota-da-carga-0.14.0.apk",
+  "sha256": "bc309af5b1d44823ca73a5d371467148147e99cbc0f851ded5c6151f498f46fb",
+  "bytes": 47321746,
+  "novidades": "Minhas cidades: cada cidade entregue acende no mapa, e os clientes de cada uma levam você a Expert. Abre em Ajustes, depois de encerrar a carga. Se o Android abrir uma janela, toque em Atualizar. No fim o app fecha sozinho: é só abrir de novo."
 }

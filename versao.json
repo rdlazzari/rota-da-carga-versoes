@@ -1,8 +1,8 @@
 {
-  "codigo": 25,
-  "nome": "0.14.0",
-  "apk": "rota-da-carga-0.14.0.apk",
-  "sha256": "bc309af5b1d44823ca73a5d371467148147e99cbc0f851ded5c6151f498f46fb",
-  "bytes": 47321746,
-  "novidades": "Minhas cidades: cada cidade entregue acende no mapa, e os clientes de cada uma levam você a Expert. Abre em Ajustes, depois de encerrar a carga. Se o Android abrir uma janela, toque em Atualizar. No fim o app fecha sozinho: é só abrir de novo."
+  "codigo": 26,
+  "nome": "0.15.0",
+  "apk": "rota-da-carga-0.15.0.apk",
+  "sha256": "864ad7be237f9475edfd3423177c39ec6f558fe540c30dd141a7df7b055906e1",
+  "bytes": 47357126,
+  "novidades": "Mapa maior e tela mais limpa. Em Mudar a ordem, toque nas entregas na ordem que você quer. No cliente, Gravar endereço guarda o lugar para a próxima nota. Se o Android abrir uma janela, toque em Atualizar. No fim o app fecha sozinho: é só abrir de novo."
 }
